@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Children's Cancer Center | Hope. Care. Cure.</title>
+  <meta name="description" content="Children's Cancer Center — Hope. Care. Cure. Established 7 December 2024.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <div class="brand">
+        <img src="assets/logo.jpg" alt="Children's Cancer Center logo" onerror="this.src='assets/logo.jpeg'; this.onerror=null;">
+        <span>Children's Cancer Center</span>
+      </div>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#services">Care</a>
+        <a href="#involved">Get Involved</a>
+        <a href="#contact" class="btn">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-inner">
+      <div class="hero-text">
+        <h1>Hope. Care. Cure.</h1>
+        <p>
+          We stand with children and families facing cancer—providing compassionate care,
+          support services, and a path toward healing.
+        </p>
+        <div class="cta">
+          <a href="mailto:childrenscancercenter7@gmail.com" class="btn primary">Email Us</a>
+          <a href="#services" class="btn ghost">Our Services</a>
+        </div>
+        <p class="established">Established 7 December 2024</p>
+      
+        <div class="values">
+          <span class="tag teal">Hope</span>
+          <span class="tag purple">Care</span>
+          <span class="tag orange">Cure</span>
+        </div>
+</div>
+      <div class="hero-art">
+        <img src="assets/logo.jpg" alt="Children's Cancer Center logo large" onerror="this.src='assets/logo.jpeg'; this.onerror=null;">
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="section">
+    <div class="container grid-2">
+      <div>
+        <h2>About Us</h2>
+        <p>
+          The Children's Cancer Center is dedicated to comprehensive, family-centered support.
+          We partner with medical teams, schools, and communities to ensure every child
+          receives the care and compassion they deserve.
+        </p>
+        <ul class="ticks">
+          <li>Child-first, family-centered approach</li>
+          <li>Free counseling and guidance</li>
+          <li>Education &amp; awareness programs</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Our Mission</h3>
+        <p>
+          To bring <strong>hope</strong>, deliver world-class <strong>care</strong>, and accelerate the journey to a <strong>cure</strong>
+          for every child with cancer.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section id="services" class="section alt">
+    <div class="container">
+      <h2>Care &amp; Support Services</h2>
+      <div class="cards">
+        <div class="card">
+          <h3>Clinical Navigation</h3>
+          <p>Guidance through diagnoses, treatment options, and hospital processes.</p>
+        </div>
+        <div class="card">
+          <h3>Family Support</h3>
+          <p>Counseling, peer groups, and resources for caregivers and siblings.</p>
+        </div>
+        <div class="card">
+          <h3>Financial Aid</h3>
+          <p>Assistance programs that help families focus on healing—not bills.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="involved" class="section">
+    <div class="container grid-2">
+      <div>
+        <h2>Get Involved</h2>
+        <p>
+          Your support fuels care and research. Join us as a volunteer, donor, or partner organization.
+        </p>
+        <div class="cta">
+          <a class="btn primary" href="#contact">Become a Volunteer</a>
+          <a class="btn ghost" href="#contact">Make a Donation</a>
+        </div>
+      </div>
+      <div class="card">
+        <h3>Ways to Help</h3>
+        <ul class="ticks">
+          <li>Volunteer at events or programs</li>
+          <li>Start a fundraiser in your community</li>
+          <li>Corporate sponsorships &amp; matching</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="section alt">
+    <div class="container">
+      <h2>Contact Us</h2>
+      <p>
+        Ready to talk? Email us or submit the form below and we’ll get back to you.
+      </p>
+      <div class="contact-grid">
+        <form class="card" onsubmit="return handleSubmit(event)">
+          <label>
+            Your Name
+            <input type="text" name="name" required>
+          </label>
+          <label>
+            Email
+            <input type="email" name="email" required>
+          </label>
+          <label>
+            Message
+            <textarea name="message" rows="5" required></textarea>
+          </label>
+          <button class="btn primary" type="submit">Send</button>
+          <p class="form-note">Demo only — no emails are sent on this static site.</p>
+        </form>
+        <div class="card contact-info">
+          <h3>Reach us directly</h3>
+          <p><strong>Email:</strong> <a href="mailto:childrenscancercenter7@gmail.com">childrenscancercenter7@gmail.com</a></p>
+          <p><strong>Phone:</strong> +8801711406273</p>
+          <p><strong>Address:</strong> Dhaka, Bangladesh</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container foot-inner">
+      <p>&copy; <span id="year"></span> Children's Cancer Center — Hope. Care. Cure.</p>
+      <p>Established 7 December 2024</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
